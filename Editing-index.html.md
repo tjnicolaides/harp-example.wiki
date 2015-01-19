@@ -11,4 +11,5 @@ Some things to try here:
 
 Read more about layout and yield in Harp here:
 http://harpjs.com/docs/development/layout
+
 http://harpjs.com/docs/development/yield
