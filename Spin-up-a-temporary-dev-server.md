@@ -12,7 +12,8 @@ Your server is listening at http://localhost:9000/
 Press Ctl+C to stop the server
 ------------`
 
-Check out more about the Harp server here: http://harpjs.com/docs/environment/server
 If you navigate to **http://localhost:9000** in your browser, you'll see a view of your project as it currently is written in the `src` directory. Try making changes to your .ejs files now and refresh to see them take effect immediately.
 
 In order for them to arrive in the `dist` directory, you will need to use **Ctrl + C** to stop the server and recompile using `harp compile ./src ./dist` again. 
+
+Check out more about the Harp server here: http://harpjs.com/docs/environment/server
