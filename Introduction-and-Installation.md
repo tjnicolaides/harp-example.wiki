@@ -10,6 +10,12 @@ If you're unsure whether you already have Node installed, open a command line on
 
 `node --version`
 
-Which should result in a message similar to:
+Which should result in a message similar to: 
 
 `v0.10.31`
+
+When you have Harp installed, you should also be able to:
+
+`harp --version`
+
+And see a similar message. Then we're ready to set up this sample project.
