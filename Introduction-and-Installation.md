@@ -18,4 +18,4 @@ When you have Harp installed, you should also be able to:
 
 `harp --version`
 
-And see a similar message. Then we're ready to set up this sample project.
+And see a similar message. Then we're ready to set up this sample project on your local machine.
