@@ -10,4 +10,4 @@ Here, we'll use the command:
 
 You should see the `dist` directory reappear along with `index.html`, and a `css` and `js` subdirectory. Open the HTML page in your browser to verify that everything compiled into a valid, styled webpage again.
 
-Read more about compiling in Harp here: http://harpjs.com/docs/environment/compile
+If you wish, you can read more about compiling in Harp here: http://harpjs.com/docs/environment/compile
